@@ -1,0 +1,13 @@
+-- ============================================================================
+-- EduCareer AI - Clearly Separated Sample Demo Dataset
+-- ============================================================================
+-- NOTE: This file is strictly for local/demo evaluation. Do NOT mix demo
+-- records with real production user accounts unless explicitly testing.
+-- Demo credentials are managed by the backend Demo Mode store or Supabase Auth
+-- test accounts created via scripts/seed.
+-- ============================================================================
+
+-- Sample Careers & Admission Documents are already seeded in 003_storage_and_seed.sql.
+-- When running with a live Supabase project, create test auth users first and
+-- then link their UUIDs into profiles/students, or run the backend in DEMO_MODE=true
+-- to use the isolated in-memory demo dataset.
